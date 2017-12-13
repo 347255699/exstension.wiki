@@ -4,7 +4,7 @@
 > > GFM由标准Markdown语法扩展而来，在GitHubz上有广泛的应用，如README文件，issues和wiki等。GitHub-Pages里的markdown是jekyII搭载的kramdown-1.9,与其他markdown解释器有一点差异。
 ##横线
 > 与markdown一致的用法，采用三个以上的星号、减号和下划线来引用  
-
+>
 	***
 	---
 	___
