@@ -1,5 +1,4 @@
 # Markdown进阶
----
 ## GFM(GitHub Flavored Markdown)笔记
 > ### 来历
 > > GFM由标准Markdown语法扩展而来，在GitHubz上有广泛的应用，如README文件，issues和wiki等。GitHub-Pages里的markdown是jekyII搭载的kramdown-1.9,与其他markdown解释器有一点差异。
